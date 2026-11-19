@@ -1,0 +1,47 @@
+:root { --bg:#fff; --fg:#1d232a; --muted:#66707a; --line:#dde2e6; --accent:#1f6f50; --warn:#b5651d; --bad:#b3261e; --card:#f6f8f9; }
+@media (prefers-color-scheme: dark) { :root { --bg:#14181c; --fg:#e6eaed; --muted:#9aa4ad; --line:#2c343b; --accent:#5cc49a; --warn:#e0a060; --bad:#f2867e; --card:#1c2227; } }
+* { box-sizing: border-box; }
+html, body { margin:0; height:100%; background:var(--bg); color:var(--fg); font:14px/1.4 system-ui, -apple-system, Segoe UI, sans-serif; }
+header { display:flex; align-items:center; gap:10px; padding:8px 12px; border-bottom:1px solid var(--line); flex-wrap:wrap; }
+.spacer { flex:1; }
+.badge { font-size:12px; padding:2px 8px; border-radius:10px; background:var(--card); border:1px solid var(--line); }
+.badge.team { color:var(--accent); border-color:var(--accent); }
+main { display:flex; height:calc(100% - 46px); }
+#map { flex:1; min-width:0; }
+aside { width:360px; overflow:auto; padding:8px 12px; border-left:1px solid var(--line); }
+@media (max-width: 760px) { main { flex-direction:column; } #map { height:55vh; flex:none; } aside { width:auto; border-left:0; } }
+h2 { font-size:13px; text-transform:uppercase; letter-spacing:.04em; color:var(--muted); margin:14px 0 6px; }
+.card { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:8px 10px; margin-bottom:6px; cursor:pointer; }
+.card.sel { border-color:var(--accent); }
+.card .t { font-weight:600; }
+.small { font-size:12px; } .muted { color:var(--muted); }
+.ok { color:var(--accent); } .warn { color:var(--warn); } .bad { color:var(--bad); }
+.notice { font-size:12px; color:var(--muted); border-left:3px solid var(--warn); padding:4px 8px; margin:6px 0; }
+.notice:empty { display:none; }
+table { border-collapse:collapse; width:100%; font-size:12px; }
+td, th { text-align:left; padding:3px 4px; border-bottom:1px solid var(--line); vertical-align:top; }
+.card table.relays { margin-top:6px; }
+code { font-size:11px; word-break:break-all; }
+button { font:inherit; padding:4px 10px; border-radius:6px; border:1px solid var(--line); background:var(--card); color:var(--fg); cursor:pointer; }
+dialog { border:1px solid var(--line); border-radius:10px; background:var(--bg); color:var(--fg); }
+dialog label { display:block; margin:8px 0; } dialog input { display:block; width:240px; padding:5px; margin-top:3px; }
+.row { display:flex; gap:8px; justify-content:flex-end; } .err { color:var(--bad); min-height:1em; }
+.leaflet-popup-content { font-size:13px; }
+/* tag colours: must match COLORS in app.js (no inline styles: CSP) */
+.c0{color:#1f77b4}.c1{color:#d62728}.c2{color:#2ca02c}.c3{color:#9467bd}.c4{color:#ff7f0e}.c5{color:#17becf}.c6{color:#8c564b}.c7{color:#e377c2}
+/* 2026-11-19: gateway / relay pins, placing panel, link buttons */
+.site-icon { background:none; border:0; }
+.pin { display:inline-block; font:600 11px/16px system-ui, sans-serif; padding:1px 6px; border-radius:5px; color:#fff; white-space:nowrap; border:2px solid #fff; box-shadow:0 1px 3px rgba(0,0,0,.4); }
+.card .pin { font-size:10px; line-height:14px; padding:0 4px; border-width:1px; box-shadow:none; vertical-align:1px; }
+.pin.gw { background:#1f6f50; } .pin.relay { background:#7a4fb5; }
+.pin.editing { outline:2px dashed #ff7f0e; outline-offset:2px; }
+.leaflet-container.placing { cursor:crosshair; }
+.placer { border:1px solid var(--accent); border-radius:8px; padding:8px 10px; margin:8px 0; background:var(--card); }
+.placer .t { font-weight:600; }
+.placer label { display:block; margin:4px 0; } .placer input { display:block; width:100%; padding:5px; margin-top:2px; font:inherit; }
+.grid2 { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+button.primary { border-color:var(--accent); color:var(--accent); font-weight:600; }
+button.link { border:0; background:none; padding:0 2px; color:var(--accent); text-decoration:underline; cursor:pointer; font-size:12px; }
+.pos { margin-top:4px; }
+.addsite { display:flex; flex-wrap:wrap; gap:6px; align-items:center; margin:6px 0 4px; }
+.addsite input { width:110px; padding:3px 5px; font:inherit; } .addsite select { font:inherit; padding:2px; }

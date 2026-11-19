@@ -1,0 +1,2 @@
+# PangoMesh gateway: let group gpio (add the gateway user, e.g. pi, to group gpio) drive the Pi's ACT/PWR LEDs for the installation check.
+SUBSYSTEM=="leds", KERNEL=="ACT|PWR", ACTION=="add", RUN+="/bin/chgrp gpio /sys%p/brightness /sys%p/trigger", RUN+="/bin/chmod g+w /sys%p/brightness /sys%p/trigger"

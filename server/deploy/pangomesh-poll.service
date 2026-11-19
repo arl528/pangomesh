@@ -1,0 +1,9 @@
+# Cloudloop API poller (option 2). Optional, untested: needs a Cloudloop API token.
+[Unit]
+Description=PangoMesh Cloudloop poller
+
+[Service]
+Type=oneshot
+EnvironmentFile=%h/.config/pangomesh-web/env
+WorkingDirectory=%h/pangomesh/server
+ExecStart=/usr/bin/python3 -u %h/pangomesh/server/cloudloop_poll.py --once

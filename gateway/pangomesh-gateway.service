@@ -1,0 +1,10 @@
+[Unit]
+Description=PangoMesh gateway cycle (collect from the RAK3172, store, Iridium uplink)
+After=local-fs.target
+
+[Service]
+Type=oneshot
+# Replace 'pi' and /home/pi if the gateway runs under another user (docs/setup/gateway-pi.md).
+User=pi
+ExecStart=/bin/sh /home/pi/pangomesh/run_cycle.sh
+TimeoutStartSec=600

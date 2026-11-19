@@ -1,0 +1,9 @@
+[Unit]
+Description=Run the PangoMesh gateway cycle 15 s after boot (RAK cuts power 5 min after a wake) and every 30 min
+
+[Timer]
+OnBootSec=15
+OnUnitActiveSec=30min
+
+[Install]
+WantedBy=timers.target

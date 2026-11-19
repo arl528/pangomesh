@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PangoMesh Tracker</title>
+<link rel="stylesheet" href="vendor/leaflet-1.9.4/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <strong>PangoMesh</strong> <span id="mode" class="badge" hidden></span>
+  <span class="spacer"></span>
+  <span id="who" class="small muted"></span>
+  <button id="loginbtn">Team login</button>
+  <button id="logoutbtn" hidden>Log out</button>
+</header>
+<main>
+  <div id="map"></div>
+  <aside>
+    <div id="notice" class="notice"></div>
+    <section id="placer" class="placer" hidden>
+      <div class="t" id="placetitle"></div>
+      <p class="small muted">Click on the map where it is, or type the coordinates (decimal degrees).</p>
+      <div class="grid2">
+        <label class="small">Latitude <input id="plat" inputmode="decimal" autocomplete="off"></label>
+        <label class="small">Longitude <input id="plon" inputmode="decimal" autocomplete="off"></label>
+      </div>
+      <label class="small">Note (optional) <input id="pnote" maxlength="80" autocomplete="off" placeholder="e.g. tree near the river"></label>
+      <p id="placeerr" class="err small"></p>
+      <div class="row"><button type="button" id="placecancel">Cancel</button><button type="button" id="placesave" class="primary">Save position</button></div>
+    </section>
+    <h2>Tags</h2>
+    <div id="tags"></div>
+    <section id="teamonly" hidden>
+      <h2>Gateway and relays</h2>
+      <div id="network"></div>
+      <form id="addsite" class="addsite small">
+        <span class="muted">Place another device:</span>
+        <select id="addkind"><option value="gateway">gateway</option><option value="relay" selected>relay</option></select>
+        <input id="addid" placeholder="ID, e.g. 22D6" maxlength="4" autocomplete="off">
+        <button type="submit">Place on map</button>
+      </form>
+      <h2>Last messages</h2>
+      <div id="messages"></div>
+    </section>
+    <p class="small muted" id="updated"></p>
+  </aside>
+</main>
+<dialog id="logindlg">
+  <form id="loginform">
+    <h3>Team login</h3>
+    <label>User <input name="user" autocomplete="username" required></label>
+    <label>Password <input name="password" type="password" autocomplete="current-password" required></label>
+    <p id="loginerr" class="err"></p>
+    <div class="row"><button type="button" id="logincancel">Cancel</button><button type="submit">Log in</button></div>
+  </form>
+</dialog>
+<script src="vendor/leaflet-1.9.4/leaflet.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

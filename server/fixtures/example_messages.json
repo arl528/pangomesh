@@ -1,0 +1,4 @@
+[
+  {"note": "synthetic example message (v2, one tag without a GPS fix)", "received_utc": "2026-11-16T18:06:01Z", "hex": "500285DEFD45FB6AE5BE40000000000000000083"},
+  {"note": "synthetic example message (v2, two tags; the position is made up, in the open ocean)", "received_utc": "2026-11-16T21:12:08Z", "hex": "500285DE9C71FB6AE5BEF70000000000000C0084EA0A027EC101D251EF00009E"}
+]

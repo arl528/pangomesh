@@ -1,0 +1,16 @@
+# systemd --user unit. Install: docs/setup/server.md (repository cloned to ~/pangomesh).
+[Unit]
+Description=PangoMesh tracking web app
+After=network-online.target
+
+[Service]
+EnvironmentFile=%h/.config/pangomesh-web/env
+WorkingDirectory=%h/pangomesh/server
+ExecStart=/usr/bin/python3 -u %h/pangomesh/server/server.py
+Restart=always
+RestartSec=5
+NoNewPrivileges=yes
+PrivateTmp=yes
+
+[Install]
+WantedBy=default.target
