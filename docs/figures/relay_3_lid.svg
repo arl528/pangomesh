@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" class="draw" viewBox="0 -18.24 182 296.64" role="img"><style>
+:root{--bg:#ffffff;--fg:#0f172a;--muted:#475569;--line:#cbd5e1;--card:#f8fafc;--wallbg:#eef1f5;--sec:#a8b0bc;
+--secs:#475569;--case:#1e293b;--gap:#ffffff;--c-lora:#1864ab;--c-mcu:#2b8a3e;--c-ird:#0b7285;--c-pwr:#6741d9;
+--c-bat:#d9480f;--c-fuse:#c2255c;--c-cable:#64748b;--c-print:#64748b;--w-red:#e03131;--w-blk:#111111;--w-yel:#fcc419;
+--w-coax:#868e96;--warn:#c92a2a;--warnbg:#fff5f5;--accent:#1864ab}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1117;--fg:#e6edf3;--muted:#9aa7b4;
+--line:#30363d;--card:#161b22;--wallbg:#1a2029;--sec:#4a5462;--secs:#9aa7b4;--case:#c9d1d9;--gap:#0d1117;
+--c-lora:#4dabf7;--c-mcu:#69db7c;--c-ird:#3bc9db;--c-pwr:#b197fc;--c-bat:#ffa94d;--c-fuse:#f783ac;--c-cable:#94a3b8;
+--c-print:#94a3b8;--w-red:#ff5c5c;--w-blk:#050505;--w-yel:#ffd43b;--w-coax:#adb5bd;--warn:#ff8787;--warnbg:#2a1416;--accent:#4dabf7}}
+:root[data-theme="dark"]{--bg:#0d1117;--fg:#e6edf3;--muted:#9aa7b4;--line:#30363d;--card:#161b22;--wallbg:#1a2029;
+--sec:#4a5462;--secs:#9aa7b4;--case:#c9d1d9;--gap:#0d1117;--c-lora:#4dabf7;--c-mcu:#69db7c;--c-ird:#3bc9db;
+--c-pwr:#b197fc;--c-bat:#ffa94d;--c-fuse:#f783ac;--c-cable:#94a3b8;--c-print:#94a3b8;--w-red:#ff5c5c;--w-blk:#050505;
+--w-yel:#ffd43b;--w-coax:#adb5bd;--warn:#ff8787;--warnbg:#2a1416;--accent:#4dabf7}
+
+.paper{fill:var(--bg)}
+.draw text,.wiring text{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;fill:var(--fg)}
+.flange{fill:none;stroke:var(--secs);stroke-width:.5;stroke-dasharray:2 1.5}
+.backwall{fill:var(--wallbg);stroke:none}.lidface{fill:var(--wallbg);stroke:var(--secs);stroke-width:.6}
+.seal{fill:none;stroke:var(--secs);stroke-width:2.6;stroke-opacity:.35}
+.screw{fill:none;stroke:var(--secs);stroke-width:.6}
+.sec{fill:var(--sec);stroke:var(--secs);stroke-width:.35}
+.hole{fill:var(--bg);stroke:var(--secs);stroke-width:.45;stroke-dasharray:1.2 .8}
+.pins{fill:var(--c-mcu);fill-opacity:.12;stroke:var(--c-mcu);stroke-width:.35;stroke-dasharray:.8 .6}
+.pt{fill-opacity:.24;stroke-width:.7}.ghost{fill:none;stroke-width:.55;stroke-dasharray:2 1.2}
+.cable{fill-opacity:.08;stroke-width:.55;stroke-dasharray:2.2 1.2}
+.c-lora{fill:var(--c-lora);stroke:var(--c-lora)}.c-mcu{fill:var(--c-mcu);stroke:var(--c-mcu)}
+.c-ird{fill:var(--c-ird);stroke:var(--c-ird)}.c-pwr{fill:var(--c-pwr);stroke:var(--c-pwr)}
+.c-bat{fill:var(--c-bat);stroke:var(--c-bat)}.c-fuse{fill:var(--c-fuse);stroke:var(--c-fuse)}
+.c-cable{fill:var(--c-cable);stroke:var(--c-cable)}.c-print{fill:var(--c-print);stroke:var(--c-print)}
+.ghost.c-lora,.ghost.c-cable,.ghost.c-print,.ghost.c-bat,.ghost.c-fuse{fill:none}
+.draw .lbl{font-weight:650;paint-order:stroke;stroke:var(--bg);stroke-width:.9;stroke-linejoin:round}
+.draw .lblm{fill:var(--muted);font-weight:500}
+.pinmark{fill:var(--w-red);stroke:var(--bg);stroke-width:.4}
+.dim,.ext{stroke:var(--muted);stroke-width:.3}.dim{marker-start:none}.dimt{fill:var(--muted)!important;font-weight:600}
+.lead{fill:none;stroke:var(--fg);stroke-width:.35}.tgt{fill:var(--fg)}
+.bub{fill:var(--fg);stroke:var(--bg);stroke-width:.5}.draw .bubt,.wiring .bubt{fill:var(--bg);font-weight:800}
+.draw .ttl{font-weight:800}.draw .leg{fill:var(--fg)}
+.wb{fill-opacity:.10;stroke-width:2}.wiring .wbt{font-size:17px;font-weight:750}.wiring .wbs{font-size:13.5px;fill:var(--muted)}
+.wiring .tl{font-size:13px;font-weight:600}.wiring .wl{font-size:13px;font-weight:700;paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+.wiring .warn{font-size:13px;font-weight:800;fill:var(--warn)}.wiring .wtitle{font-size:20px;font-weight:800}
+.wg{fill:none;stroke:var(--gap);stroke-width:11;stroke-linejoin:round}
+.wc{fill:none;stroke:var(--case);stroke-width:6.4;stroke-linejoin:round}
+.w{fill:none;stroke-width:3.8;stroke-linejoin:round}
+.w-red{stroke:var(--w-red)}.w-blk{stroke:var(--w-blk)}.w-yel{stroke:var(--w-yel)}.w-coax{stroke:var(--w-coax);stroke-dasharray:7 4}
+.tm{fill:var(--bg);stroke:var(--fg);stroke-width:2}.jn{fill:var(--fg)}
+.xt rect{fill:#f59f00;stroke:var(--fg);stroke-width:1.2}
+.hdr{fill:var(--card);stroke:var(--line);stroke-width:1.5}
+.pin{stroke:var(--fg);stroke-width:1.4}.pin.pg{fill:var(--card)}.pin.pr{fill:var(--w-red)}.pin.pb{fill:#111}
+.pin.py{fill:var(--w-yel)}.pin.px{fill:var(--bg);stroke:var(--warn);stroke-dasharray:3 2}
+.wiring .pn{font-size:11.5px;font-weight:800}.wiring .pn.pr,.wiring .pn.pb{fill:#fff}.wiring .pn.py{fill:#111}
+.wiring .pn.px{fill:var(--warn)}
+.hold{fill:var(--c-bat);fill-opacity:.15;stroke:var(--c-bat);stroke-width:1.5}.cell{fill:var(--c-bat);fill-opacity:.55}
+.sw{fill:none;stroke:var(--fg);stroke-width:2.2}.ant{fill:none;stroke:var(--fg);stroke-width:2.4}
+.res{fill:var(--bg);stroke:var(--fg);stroke-width:2}.cut{stroke:var(--warn);stroke-width:3}
+.usbtube{fill:var(--c-cable);fill-opacity:.12;stroke:var(--c-cable);stroke-width:1.2;stroke-dasharray:5 3}
+</style><rect class="paper" x="0" y="-18.24" width="182" height="296.64"/><g><rect class="lidface" x="36" y="16" width="110" height="166" rx="20"/><rect class="seal" x="46" y="26" width="90" height="146" rx="10"/><circle class="hole" cx="40.5" cy="151.56" r="1.7"/><circle class="hole" cx="40.5" cy="46.44" r="1.7"/><circle class="hole" cx="141.5" cy="151.56" r="1.7"/><circle class="hole" cx="141.5" cy="46.44" r="1.7"/><rect class="pt c-bat" x="61.75" y="116.7" width="58.5" height="32.4" rx="0.8"/><rect class="pt c-bat" x="61.75" y="82.8" width="58.5" height="32.4" rx="0.8"/><rect class="pt c-bat" x="61.75" y="48.9" width="58.5" height="32.4" rx="0.8"/><text class="lbl" x="91" y="134.34" font-size="4" text-anchor="middle">2×AA holder 1</text><text class="lbl" x="91" y="100.44" font-size="4" text-anchor="middle">2×AA holder 2</text><text class="lbl" x="91" y="66.54" font-size="4" text-anchor="middle">2×AA holder 3</text><text class="lblm" x="39" y="13.38" font-size="3.84" text-anchor="start">← box RIGHT side</text><text class="lblm" x="143" y="13.38" font-size="3.84" text-anchor="end">box LEFT side →</text><text class="lblm" x="91" y="188.38" font-size="3.84" text-anchor="middle">seen from inside (lid face-down on the bench)</text><polyline class="lead" points="19.32,42.9 32.98,42.9 91,42.9"/><circle class="tgt" cx="91" cy="42.9" r="1.41"/><circle class="bub" cx="14.28" cy="42.9" r="5.04"/><text class="bubt" x="14.28" y="45.02" font-size="5.8" text-anchor="middle">10</text><polyline class="lead" points="19.32,151.56 32.98,151.56 40.5,151.56"/><circle class="tgt" cx="40.5" cy="151.56" r="1.41"/><circle class="bub" cx="14.28" cy="151.56" r="5.04"/><text class="bubt" x="14.28" y="153.68" font-size="5.8" text-anchor="middle">12</text><polyline class="lead" points="162.68,123.9 149.02,123.9 109,123.9"/><circle class="tgt" cx="109" cy="123.9" r="1.41"/><circle class="bub" cx="167.72" cy="123.9" r="5.04"/><text class="bubt" x="167.72" y="126.02" font-size="5.8" text-anchor="middle">9</text><polyline class="lead" points="162.68,152 149.02,152 134.5,152"/><circle class="tgt" cx="134.5" cy="152" r="1.41"/><circle class="bub" cx="167.72" cy="152" r="5.04"/><text class="bubt" x="167.72" y="154.12" font-size="5.8" text-anchor="middle">11</text></g><text class="ttl" x="4" y="-0.48" font-size="6.24">Relay box: lid, inside face (1:1 mm, from</text><text class="ttl" x="4" y="6.72" font-size="6.24">simple_boxes.py v1)</text><circle class="bub" cx="10.8" cy="215.12" r="4.32"/><text class="bubt" x="10.8" y="216.85" font-size="4.8" text-anchor="middle">9</text><text class="leg" x="20.48" y="216.85" font-size="4.42">3 × 2×AA holders on the lid: Inside face, open side into the box,</text><text class="leg" x="20.48" y="223.09" font-size="4.42">long side horizontal, stacked 1.5 mm apart. Wired in PARALLEL (2S3P).</text><text class="leg" x="20.48" y="229.33" font-size="4.42">Fix: glue or VHB (TBC).</text><circle class="bub" cx="10.8" cy="235.4" r="4.32"/><text class="bubt" x="10.8" y="237.13" font-size="4.8" text-anchor="middle">10</text><text class="leg" x="20.48" y="237.13" font-size="4.42">XT30 + leads: Holders → female XT30 (lid side); male XT30 → 2 Dupont</text><text class="leg" x="20.48" y="243.37" font-size="4.42">(tub side). Zip-tie the leads; routing TBC.</text><circle class="bub" cx="10.8" cy="249.44" r="4.32"/><text class="bubt" x="10.8" y="251.17" font-size="4.8" text-anchor="middle">11</text><text class="leg" x="20.48" y="251.17" font-size="4.42">Glue-bead seal: Flange groove 3 × 1.5 mm. Bead cured with 1 M3 washer</text><text class="leg" x="20.48" y="257.41" font-size="4.42">per screw + cling film, then washers out.</text><circle class="bub" cx="10.8" cy="263.48" r="4.32"/><text class="bubt" x="10.8" y="265.21" font-size="4.8" text-anchor="middle">12</text><text class="leg" x="20.48" y="265.21" font-size="4.42">Lid screws ×4: Into M3 inserts in the flange (M3×8? TBC). Cross</text><text class="leg" x="20.48" y="271.45" font-size="4.42">pattern, no washers at final close.</text></svg>

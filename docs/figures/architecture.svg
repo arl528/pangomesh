@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" width="1000" height="400" font-family="Helvetica, Arial, sans-serif" font-size="13">
+  <title>PangoMesh architecture</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#37474f"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1000" height="400" fill="#ffffff"/>
+  <text x="20" y="28" font-size="16" font-weight="bold" fill="#1b2a33">PangoMesh: tag positions from the forest to a web map</text>
+
+  <!-- tags -->
+  <g fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.5">
+    <rect x="20" y="90" width="110" height="44" rx="8"/>
+    <rect x="20" y="160" width="110" height="44" rx="8"/>
+    <rect x="20" y="230" width="110" height="44" rx="8"/>
+  </g>
+  <g fill="#1b2a33" text-anchor="middle">
+    <text x="75" y="110">Tag</text><text x="75" y="125" font-size="11">any LoRa device</text>
+    <text x="75" y="180">Tag</text><text x="75" y="195" font-size="11">beacon, 1-2 min</text>
+    <text x="75" y="250">Tag</text><text x="75" y="265" font-size="11">magic 0xA7</text>
+  </g>
+
+  <!-- relays -->
+  <g fill="#fff8e1" stroke="#f9a825" stroke-width="1.5">
+    <rect x="190" y="110" width="130" height="54" rx="8"/>
+    <rect x="190" y="210" width="130" height="54" rx="8"/>
+  </g>
+  <g fill="#1b2a33" text-anchor="middle">
+    <text x="255" y="132">Relay (optional)</text><text x="255" y="150" font-size="11">Nucleo + SX1262</text>
+    <text x="255" y="232">Relay (optional)</text><text x="255" y="250" font-size="11">tree mesh</text>
+  </g>
+
+  <!-- gateway box -->
+  <rect x="380" y="70" width="290" height="250" rx="10" fill="#f5f7fa" stroke="#546e7a" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="525" y="92" text-anchor="middle" font-weight="bold" fill="#1b2a33">Gateway box</text>
+  <g stroke-width="1.5">
+    <rect x="400" y="110" width="250" height="52" rx="8" fill="#e3f2fd" stroke="#1565c0"/>
+    <rect x="400" y="185" width="250" height="52" rx="8" fill="#ede7f6" stroke="#5e35b1"/>
+    <rect x="400" y="258" width="250" height="44" rx="8" fill="#fce4ec" stroke="#ad1457"/>
+  </g>
+  <g fill="#1b2a33" text-anchor="middle">
+    <text x="525" y="131">Gateway radio: RAK3172</text>
+    <text x="525" y="149" font-size="11">always on (4 AA); mesh root; wakes the Pi</text>
+    <text x="525" y="206">Raspberry Pi 4 (32 AA, switched)</text>
+    <text x="525" y="224" font-size="11">one short cycle per hour</text>
+    <text x="525" y="278">RockBLOCK 9704 (Iridium IMT)</text>
+    <text x="525" y="294" font-size="11">on the Pi's USB</text>
+  </g>
+
+  <!-- cloud side -->
+  <g stroke-width="1.5">
+    <rect x="730" y="90" width="120" height="50" rx="25" fill="#eceff1" stroke="#455a64"/>
+    <rect x="730" y="175" width="120" height="50" rx="8" fill="#eceff1" stroke="#455a64"/>
+    <rect x="730" y="260" width="120" height="58" rx="8" fill="#e0f2f1" stroke="#00695c"/>
+    <rect x="890" y="260" width="90" height="58" rx="8" fill="#ffffff" stroke="#455a64"/>
+  </g>
+  <g fill="#1b2a33" text-anchor="middle">
+    <text x="790" y="113">Iridium</text><text x="790" y="128" font-size="11">satellites</text>
+    <text x="790" y="197">Cloudloop</text><text x="790" y="213" font-size="11">IMT data service</text>
+    <text x="790" y="281">Web server</text><text x="790" y="296" font-size="11">Python + SQLite</text><text x="790" y="310" font-size="11">Leaflet map</text>
+    <text x="935" y="284">Browser</text><text x="935" y="300" font-size="11">team / public</text>
+  </g>
+
+  <!-- arrows -->
+  <g stroke="#37474f" stroke-width="1.6" fill="none" marker-end="url(#a)">
+    <path d="M130,112 L188,132"/>
+    <path d="M130,182 L188,145"/>
+    <path d="M130,182 L188,228"/>
+    <path d="M130,252 L188,240"/>
+    <path d="M320,137 L398,137"/>
+    <path d="M320,237 C360,237 360,150 398,147"/>
+    <path d="M130,112 C250,60 360,90 398,120" stroke-dasharray="4 3"/>
+    <path d="M525,162 L525,183"/>
+    <path d="M525,237 L525,256"/>
+    <path d="M650,280 C700,280 700,115 728,115"/>
+    <path d="M790,140 L790,173"/>
+    <path d="M790,225 L790,258"/>
+    <path d="M850,289 L888,289"/>
+  </g>
+  <g fill="#37474f" font-size="11">
+    <text x="326" y="128">DATA</text>
+    <text x="250" y="72">direct reception</text>
+    <text x="535" y="177">UART</text>
+    <text x="535" y="252">USB serial</text>
+    <text x="676" y="222">IMT</text>
+    <text x="798" y="245">HTTPS webhook</text>
+    <text x="20" y="355" font-size="12" fill="#546e7a">LoRa: 916 MHz, SF10 / BW 125 kHz / CR 4/5, sync 0x3444 (US tests).</text>
+    <text x="20" y="373" font-size="12" fill="#546e7a">The gateway floods a tree beacon (0xB3); relays pick a parent and forward beacons in ACKed DATA frames (0xB1 / 0xB2).</text>
+  </g>
+</svg>
