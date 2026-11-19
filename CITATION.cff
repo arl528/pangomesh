@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "PangoMesh: a low-power LoRa mesh with an Iridium uplink for wildlife tracking"
+type: software
+authors:
+  - family-names: Lettermann
+    given-names: Arthur
+  - family-names: Miyazaki
+    given-names: Lucas
+  - family-names: Challita
+    given-names: Elio
+version: 0.1.0
+date-released: "2026-11-19"
+repository-code: "https://github.com/arl528/pangomesh"
+license:
+  - MIT
+  - CERN-OHL-P-2.0
+  - CC-BY-4.0
+abstract: >-
+  PangoMesh carries 24-byte position beacons from LoRa tags on animals through a
+  self-forming LoRa tree mesh of battery-powered relays to a gateway, where a
+  RAK3172 radio buffers them and wakes a Raspberry Pi once an hour to send them
+  over Iridium (RockBLOCK 9704) to a web map with an anti-poaching public view.
+  Code is MIT, hardware design files CERN-OHL-P-2.0, documentation CC BY 4.0.
+keywords:
+  - LoRa
+  - mesh network
+  - Iridium
+  - wildlife tracking
+  - pangolin
+  - conservation technology
+  - open hardware

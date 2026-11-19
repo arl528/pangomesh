@@ -1,0 +1,35 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.9", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Uplink format (gateway)
+        run: python3 test_uplink.py
+        working-directory: gateway
+      - name: Beacon format test vector
+        run: python3 tools/pm_beacon.py
+      - name: Server tests
+        run: python3 -m unittest discover -s tests -v
+        working-directory: server
+
+  protocol:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Proto copies + C++ host test
+        run: CXX=g++ sh tools/run_tests.sh

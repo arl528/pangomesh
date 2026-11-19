@@ -1,0 +1,22 @@
+PangoMesh hardware design files (the hardware/ folder: enclosure CAD scripts
+and the exported 3D models) are
+
+Copyright (c) 2026 Arthur Lettermann, Lucas Miyazaki, Elio Challita
+
+and licensed under the CERN Open Hardware Licence Version 2 - Permissive
+(SPDX: CERN-OHL-P-2.0).
+
+You may redistribute and modify this source and make products using it under
+the terms of the CERN-OHL-P v2 (https://ohwr.org/cern_ohl_p_v2.txt).
+
+This source is distributed WITHOUT ANY EXPRESS OR IMPLIED WARRANTY, INCLUDING
+OF MERCHANTABILITY, SATISFACTORY QUALITY AND FITNESS FOR A PARTICULAR PURPOSE.
+Please see the CERN-OHL-P v2 for applicable conditions.
+
+Source location: https://github.com/arl528/pangomesh
+
+-------------------------------------------------------------------------------
+TODO (before publishing): replace this notice with, or append, the full
+official licence text from https://ohwr.org/cern_ohl_p_v2.txt (it could not be
+fetched while this repository was assembled offline).
+-------------------------------------------------------------------------------

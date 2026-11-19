@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+*.egg-info/
+
+# Firmware build outputs (build them yourself: see each firmware README)
+.pio/
+.vscode/
+firmware/**/build/
+*.bin
+*.elf
+*.hex
+
+# Enclosure exports written by the CAD scripts (curated exports live in hardware/enclosures/models/)
+hardware/enclosures/out/
+hardware/enclosures/previous/out/
+*.gcode
+*.gcode.3mf
+
+# Live data and secrets: never commit
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+.env
+server/env
+gateway/outbox/
+gateway/data/
+
+# OS / editor
+.DS_Store
+*.swp
+*.sync-conflict-*
+
+# Local tool folders created by the docs' commands
+/build/
+cadenv/
+wheels/
+*.log
